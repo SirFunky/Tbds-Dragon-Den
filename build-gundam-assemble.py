@@ -97,7 +97,7 @@ shutil.copy2(ROOT / 'battletech/gallery.js', assets / 'gallery.js')
 
 miniatures = ROOT / 'miniatures.html'
 text = miniatures.read_text(encoding='utf-8')
-text = text.replace('<h3 class="project-title">Gundam Assemble</h3>\n            <p class="project-desc">Projekt kommer här.</p>', '<h3 class="project-title">Gundam Assemble</h3>\n            <p class="project-desc">Blå rustning, vita paneler och gulddetaljer — 16 bilder från målning till färdig gräsbas.</p>\n            <a href="gundam-assemble.html" class="btn-ghost">Gundam Assemble gallery <span aria-hidden="true">↗</span></a>')
+text = text.replace('<h3 class="project-title">Gundam Assemble</h3>\n            <p class="project-desc">Projekt kommer här.</p>', '<h3 class="project-title">Gundam Assemble</h3>\n            <p class="project-desc">Blue armour, white panels and gold details in 16 photos, from painting to the finished grass base.</p>\n            <a href="gundam-assemble.html" class="btn-ghost">Gundam Assemble gallery <span aria-hidden="true">↗</span></a>')
 assert 'href="gundam-assemble.html"' in text
 miniatures.write_text(text, encoding='utf-8')
 

@@ -6,18 +6,18 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 PHOTOS = [
-    ('567035450_817520564506763_6958628259750705836_n.jpg', 'Tre ljusgröna T’au-stridsdräkter tillsammans på målarbordet'),
-    ('567536660_798889469635913_7918646667310322413_n.jpg', 'T’au-stridsdräkt framifrån med axelmonterade missiler och sköld'),
-    ('568749323_1386144199516578_8533239431904903947_n.jpg', 'T’au-stridsdräkt med missiler och sköld från sidan'),
-    ('567074723_3881310915333062_7070175944890819471_n.jpg', 'T’au-stridsdräkt med missiler och sköld bakifrån'),
-    ('566621938_812150211533143_496504508971240830_n.jpg', 'T’au-stridsdräkt med missiler och sköld från motsatt sida'),
-    ('567128296_2091849838221089_2979482089961047823_n.jpg', 'T’au-stridsdräkt framifrån med två flerpipiga vapen'),
-    ('566605722_861772766417129_5864228369080474421_n.jpg', 'T’au-stridsdräkt med två flerpipiga vapen från sidan'),
-    ('568230279_1877210079527064_2540573124001606712_n.jpg', 'T’au-stridsdräkt med två flerpipiga vapen bakifrån'),
-    ('569211177_25152768514363758_5746616724791314999_n.jpg', 'T’au-stridsdräkt med två flerpipiga vapen från motsatt sida'),
-    ('569843672_730027626772570_3037234761979942860_n.jpg', 'Tre T’au-stridsdräkter med den främre modellen vänd åt sidan'),
-    ('567122761_1344002890529458_2547246032671917403_n.jpg', 'Närmare sidovy av T’au-stridsdräktens flerpipiga vapen'),
-    ('568203675_670494812523131_9040331940086487516_n.jpg', 'Bakre detaljvy av T’au-stridsdräktens ryggaggregat'),
+    ('567035450_817520564506763_6958628259750705836_n.jpg', 'Three light green T’au battlesuits together on the workbench'),
+    ('567536660_798889469635913_7918646667310322413_n.jpg', 'Front view of a T’au battlesuit with shoulder-mounted missiles and a shield'),
+    ('568749323_1386144199516578_8533239431904903947_n.jpg', 'Side view of a T’au battlesuit with missiles and a shield'),
+    ('567074723_3881310915333062_7070175944890819471_n.jpg', 'Rear view of a T’au battlesuit with missiles and a shield'),
+    ('566621938_812150211533143_496504508971240830_n.jpg', 'T’au battlesuit with missiles and a shield from the opposite side'),
+    ('567128296_2091849838221089_2979482089961047823_n.jpg', 'Front view of a T’au battlesuit with two multi-barrelled weapons'),
+    ('566605722_861772766417129_5864228369080474421_n.jpg', 'Side view of a T’au battlesuit with two multi-barrelled weapons'),
+    ('568230279_1877210079527064_2540573124001606712_n.jpg', 'Rear view of a T’au battlesuit with two multi-barrelled weapons'),
+    ('569211177_25152768514363758_5746616724791314999_n.jpg', 'T’au battlesuit with two multi-barrelled weapons from the opposite side'),
+    ('569843672_730027626772570_3037234761979942860_n.jpg', 'Three T’au battlesuits with the front model turned to the side'),
+    ('567122761_1344002890529458_2547246032671917403_n.jpg', 'Close side view of the T’au battlesuit’s multi-barrelled weapons'),
+    ('568203675_670494812523131_9040331940086487516_n.jpg', 'Rear close-up of the T’au battlesuit’s backpack unit'),
 ]
 
 
@@ -56,7 +56,7 @@ for number, (filename, caption) in enumerate(PHOTOS, 1):
 
 section = '''      <section class="project-card" aria-labelledby="tau-battlesuit-team-heading">
         <h2 id="tau-battlesuit-team-heading" class="project-title">T’au Battlesuit Team</h2>
-        <p>Tre ljusgröna stridsdräkter på målarbordet. Samlingsbilder och närbilder visar beväpning, sköld och ryggaggregat från flera vinklar.</p>
+        <p>Three light green battlesuits on the workbench. Group shots and close-ups show weapons, shields and backpack units from several angles.</p>
         <div class="model-gallery">
 ''' + '\n'.join(figures) + '''
         </div>

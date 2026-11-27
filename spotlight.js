@@ -30,7 +30,7 @@ function scheduleRotation() {
 
 function setPlaying(enabled) {
   playing = enabled;
-  toggle.textContent = playing ? "Pausa" : "Starta bildspel";
+  toggle.textContent = playing ? "Pause" : "Play";
   scheduleRotation();
 }
 

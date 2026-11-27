@@ -75,7 +75,7 @@ css += '\n.transformers-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}\n
 shutil.copy2(ROOT / 'battletech/gallery.js', assets / 'gallery.js')
 miniatures = ROOT / 'miniatures.html'
 text = miniatures.read_text(encoding='utf-8')
-text = text.replace('<h3 class="project-title">Transformers</h3>\n            <p class="project-desc">Projekt kommer här.</p>', '<h3 class="project-title">Transformers</h3>\n            <p class="project-desc">Blå rustning, metalldetaljer och grusbas — tolv bilder från målarbordet.</p>\n            <a href="transformers.html" class="btn-ghost">Transformers gallery <span aria-hidden="true">↗</span></a>')
+text = text.replace('<h3 class="project-title">Transformers</h3>\n            <p class="project-desc">Projekt kommer här.</p>', '<h3 class="project-title">Transformers</h3>\n            <p class="project-desc">Blue armour, metallic details and a gravel base in twelve photos from the workbench.</p>\n            <a href="transformers.html" class="btn-ghost">Transformers gallery <span aria-hidden="true">↗</span></a>')
 miniatures.write_text(text, encoding='utf-8')
 files = [ROOT / name for name in ('transformers.html', 'miniatures.html', 'style.css', 'site-header.css', 'Eldritch shadows/IconDragonDenSketchEmbedded.svg')]
 files += sorted(assets.iterdir())

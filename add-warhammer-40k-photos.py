@@ -9,15 +9,15 @@ root = Path.cwd()
 assets = root / 'warhammer-40k'
 assets.mkdir(exist_ok=True)
 photos = [
-('566586797_806562775597156_7065386038578733021_n.jpg', 'Överblick över spelbordet med miniatyrer, byggnader och blå terräng.'),
-('566523957_684610158027604_955205050975590819_n.jpg', 'Hela Warhammer 40K-samlingen och terrängen från sidan.'),
-('566555931_1855532975392644_4617747165008533794_n.jpg', 'Spelbordet från motsatt håll med miniatyrer mellan byggnaderna.'),
-('566352915_2592134654494277_5346497023145157381_n.jpg', 'Närbild av miniatyrerna på den blå terrängen och det mönstrade spelbrädet.'),
-('566500068_1160218445439146_1166518642782164651_n.jpg', 'Miniatyrer och egenbyggd terräng med en stor industribyggnad i mitten.'),
-('566352915_3159880864170217_8209127777357871127_n.jpg', 'Närbild av miniatyrsamlingen och röda modeller på svart terräng med blå detaljer.'),
-('597867359_4187537598152323_2833569144627388591_n.jpg', 'Överblick längs spelbordet med silverfärgade miniatyrer, gröna stridsdräkter och blå terräng.'),
-('597586105_2053977042086624_1881400999924939937_n.jpg', 'Gröna stridsdräkter och drönare bland industribyggnader och svart terräng med blå detaljer.'),
-('598140515_1315844240585704_7414727917030348504_n.jpg', 'Spelbordets mitt med silverfärgade miniatyrer, gröna stridsdräkter och en inhägnad industribyggnad.'),
+('566586797_806562775597156_7065386038578733021_n.jpg', 'Overview of the tabletop with miniatures, buildings and blue terrain.'),
+('566523957_684610158027604_955205050975590819_n.jpg', 'Side view of the full Warhammer 40K collection and terrain.'),
+('566555931_1855532975392644_4617747165008533794_n.jpg', 'View from the opposite end of the table, with miniatures between buildings.'),
+('566352915_2592134654494277_5346497023145157381_n.jpg', 'Close-up of miniatures on the blue terrain and patterned game board.'),
+('566500068_1160218445439146_1166518642782164651_n.jpg', 'Miniatures and scratch-built terrain with a large industrial building at the centre.'),
+('566352915_3159880864170217_8209127777357871127_n.jpg', 'Close-up of the collection and red models on black terrain with blue details.'),
+('597867359_4187537598152323_2833569144627388591_n.jpg', 'View along the tabletop with silver miniatures, green battlesuits and blue terrain.'),
+('597586105_2053977042086624_1881400999924939937_n.jpg', 'Green battlesuits and drones among industrial buildings and black terrain with blue details.'),
+('598140515_1315844240585704_7414727917030348504_n.jpg', 'Centre of the tabletop with silver miniatures, green battlesuits and a fenced industrial building.'),
 ]
 figures = []
 for i, (name, alt) in enumerate(photos, 1):
@@ -29,14 +29,14 @@ for i, (name, alt) in enumerate(photos, 1):
         image.thumbnail((1200, 1600))
         width, height = image.size
         image.save(assets / f'photo-{i:02}.webp', quality=86)
-    figures.append(f'          <a href="warhammer-40k/photo-{i:02}.jpg" aria-label="Visa bild {i} i full storlek"><img src="warhammer-40k/photo-{i:02}.webp" alt="{escape(alt, quote=True)}" width="{width}" height="{height}" loading="lazy" decoding="async" /></a>')
+    figures.append(f'          <a href="warhammer-40k/photo-{i:02}.jpg" aria-label="View photo {i} at full size"><img src="warhammer-40k/photo-{i:02}.webp" alt="{escape(alt, quote=True)}" width="{width}" height="{height}" loading="lazy" decoding="async" /></a>')
 page_path = root / 'warhammer-40k.html'
 page = page_path.read_text(encoding='utf-8')
 if 'href="warhammer-40k/gallery.css"' not in page:
     page = page.replace('  <link rel="stylesheet" href="site-header.css" />', '  <link rel="stylesheet" href="site-header.css" />\n  <link rel="stylesheet" href="warhammer-40k/gallery.css" />')
 gallery = '''      <section class="project-card warhammer-photos" aria-labelledby="photos-heading">
-        <h2 id="photos-heading" class="project-title">Bilder från spelbordet</h2>
-        <p class="project-desc">Miniatyrer och terräng från min Warhammer 40K-samling. Klicka på en bild för att se den i full storlek.</p>
+        <h2 id="photos-heading" class="project-title">Tabletop photos</h2>
+        <p class="project-desc">Miniatures and terrain from my Warhammer 40K collection. Select a photo to view it at full size.</p>
         <div class="warhammer-gallery">
 ''' + '\n'.join(figures) + '''
         </div>

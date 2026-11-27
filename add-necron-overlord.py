@@ -7,10 +7,10 @@ import importlib.util
 
 ROOT = Path(__file__).resolve().parent
 photos = [
-    ('462545900_1079054513381728_3302482519517058375_n.jpg', 'front', 'Necron Overlord framifrån med silverfärgad rustning och blå energidetaljer'),
-    ('462541980_1657528591830765_7543056482946927737_n.jpg', 'angle', 'Necron Overlord snett framifrån med blå energikula'),
-    ('462550311_968975895271408_3489396070849030221_n.jpg', 'side', 'Necron Overlord från sidan med sitt långa vapen'),
-    ('462566376_1090969959701817_4345943960082354252_n.jpg', 'back', 'Necron Overlord bakifrån med metallmantel och blå detaljer'),
+    ('462545900_1079054513381728_3302482519517058375_n.jpg', 'front', 'Front view of the Necron Overlord with silver armour and blue energy effects'),
+    ('462541980_1657528591830765_7543056482946927737_n.jpg', 'angle', 'Angled front view of the Necron Overlord with a blue energy orb'),
+    ('462550311_968975895271408_3489396070849030221_n.jpg', 'side', 'Side view of the Necron Overlord with its long weapon'),
+    ('462566376_1090969959701817_4345943960082354252_n.jpg', 'back', 'Rear view of the Necron Overlord with a metal cloak and blue details'),
 ]
 figures = []
 assets = []
@@ -33,7 +33,7 @@ page = ROOT / 'slay-the-gray.html'
 html = page.read_text(encoding='utf-8')
 section = '''      <section class="project-card" aria-labelledby="necron-overlord-heading">
         <h2 id="necron-overlord-heading" class="project-title">Necron Overlord</h2>
-        <p>Silverfärgad rustning och klarblå energidetaljer, fotograferad från fyra vinklar.</p>
+        <p>Silver armour and bright blue energy effects, photographed from four angles.</p>
         <div class="model-gallery">
 ''' + '\n'.join(figures) + '''
         </div>

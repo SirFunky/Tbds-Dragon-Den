@@ -10,25 +10,25 @@ ROOT = Path(__file__).resolve().parent
 DOWNLOADS = Path('C:/Users/Niklas/Downloads')
 GROUPS = [
     ('tau-battlesuit-drones', 'T’au Battlesuit &amp; Drones',
-     'Ljusgrön stridsdräkt med två drönare, fotograferad från fyra vinklar.', [
-        ('551879454_1377479480398844_1789748016251534242_n.jpg', 'T’au-stridsdräkt framifrån med två drönare'),
-        ('553138707_1337428884559105_2890619413318650661_n.jpg', 'T’au-stridsdräkt och drönare från sidan'),
-        ('553576388_843413061446339_2638514066811038907_n.jpg', 'T’au-stridsdräkt bakifrån med två drönare'),
-        ('551705432_656022110908963_4539291129374918031_n.jpg', 'T’au-stridsdräkt och drönare från motsatt sida'),
+     'Light green battlesuit with two drones, photographed from four angles.', [
+        ('551879454_1377479480398844_1789748016251534242_n.jpg', 'Front view of a T’au battlesuit with two drones'),
+        ('553138707_1337428884559105_2890619413318650661_n.jpg', 'Side view of a T’au battlesuit and drones'),
+        ('553576388_843413061446339_2638514066811038907_n.jpg', 'Rear view of a T’au battlesuit with two drones'),
+        ('551705432_656022110908963_4539291129374918031_n.jpg', 'T’au battlesuit and drones from the opposite side'),
     ]),
     ('tau-heavy-battlesuit', 'T’au Heavy Battlesuit',
-     'Ljusgrön stridsdräkt med tung beväpning och sköld, fotograferad från fyra vinklar.', [
-        ('552895472_2189284954909368_8741816438901215483_n.jpg', 'Tung T’au-stridsdräkt framifrån med kanon och sköld'),
-        ('553565519_1331845578473493_1265992919407378752_n.jpg', 'Tung T’au-stridsdräkt från sidan med sköld'),
-        ('552777729_1859110831308609_3384084131895457692_n.jpg', 'Tung T’au-stridsdräkt bakifrån'),
-        ('552783237_693094980480660_1951914762583818801_n.jpg', 'Tung T’au-stridsdräkt från sidan med kanonen i profil'),
+     'Light green battlesuit with heavy weapons and a shield, photographed from four angles.', [
+        ('552895472_2189284954909368_8741816438901215483_n.jpg', 'Front view of a heavy T’au battlesuit with a cannon and shield'),
+        ('553565519_1331845578473493_1265992919407378752_n.jpg', 'Side view of a heavy T’au battlesuit with its shield'),
+        ('552777729_1859110831308609_3384084131895457692_n.jpg', 'Rear view of a heavy T’au battlesuit'),
+        ('552783237_693094980480660_1951914762583818801_n.jpg', 'Side view of a heavy T’au battlesuit showing the cannon in profile'),
     ]),
     ('necron-warriors-purple', 'Necron Warriors — Purple &amp; Blue',
-     'Silverfärgade Necron Warriors med lila och blå vapendetaljer. Fyra vinklar av modellen med det lila vapnet.', [
-        ('545677660_796103369774911_6949482957350345881_n.jpg', 'Necron Warrior framifrån med lila vapen och fler Necrons i bakgrunden'),
-        ('545458695_1422970122116532_3434412964288697175_n.jpg', 'Necron Warrior från sidan med lila vapen'),
-        ('546615410_777285278373212_3053022760110017224_n.jpg', 'Necron Warrior bakifrån med blåbeväpnad Necron i bakgrunden'),
-        ('546170640_938452475164687_3890928982938335483_n.jpg', 'Necron Warrior från motsatt sida med lila vapen'),
+     'Silver Necron Warriors with purple and blue weapon details. Four angles of the model with the purple weapon.', [
+        ('545677660_796103369774911_6949482957350345881_n.jpg', 'Front view of a Necron Warrior with a purple weapon and more Necrons in the background'),
+        ('545458695_1422970122116532_3434412964288697175_n.jpg', 'Side view of a Necron Warrior with a purple weapon'),
+        ('546615410_777285278373212_3053022760110017224_n.jpg', 'Rear view of a Necron Warrior with a blue-armed Necron in the background'),
+        ('546170640_938452475164687_3890928982938335483_n.jpg', 'Necron Warrior with a purple weapon from the opposite side'),
     ]),
 ]
 
