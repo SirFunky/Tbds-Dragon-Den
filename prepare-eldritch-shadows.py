@@ -27,7 +27,7 @@ URLS = publication['URLS']
 
 def section_files():
     return sorted(p for p in SECTION.rglob('*') if p.is_file() and (p.name == '.htaccess' or p.suffix in {
-        '.html', '.css', '.js', '.svg', '.png', '.pdf', '.docx', '.json'
+        '.html', '.css', '.js', '.svg', '.png', '.webp', '.pdf', '.docx', '.json'
     }) and p != SECTION / 'adventures' / 'into-the-fog.docx')
 
 
@@ -155,6 +155,7 @@ for (const test of JSON.parse(fs.readFileSync(0, 'utf8'))) {
 def package():
     files = sorted(set(section_files() + redirects() + [LEGACY / '.htaccess', SOURCE_PDF] + [ROOT / name for name in [
         'index.html', 'contact.html', 'style.css', 'site-header.css',
+        'guilds-and-dragons/dragon-among-mortals-spotlight.webp',
         'Eldritch shadows/IconDragonDenSketchEmbedded.svg', 'Eldritch shadows/IconRuneStarEmbedded.svg'
     ]]))
     for source in files:
