@@ -12,8 +12,24 @@ header=template.split('<body>')[1].split('<main id="main">')[0]
 
 def img(i,alt,eager=False):
     return f'<img src="{A}/web/{names[i]}" alt="{escape(alt)}" {"fetchpriority=high" if eager else "loading=lazy"} decoding="async">'
+alternate_descriptions = {
+    2: 'Viceroy Drepur with a raised blade and pale turquoise folds',
+    3: 'Viceroy Drepur in profile, showing the trail of turquoise cloth above the base',
+    4: 'Viceroy Drepur with the blade crossing above a sweep of turquoise cloth',
+    6: 'The Patrician with dark armour over turquoise folds and a textured base',
+    7: 'The Patrician in profile, with ribbons of turquoise cloth trailing behind',
+    8: 'The Patrician with an outstretched arm above the turquoise folds',
+    10: 'Sir Haqfel with the curved blade extending to the right',
+    11: 'Sir Haqfel edge-on, with a dark cloak and a narrow turquoise trail',
+    12: 'Sir Haqfel from the back, with the curved blade and trailing cloth visible',
+    14: 'Grodrig the Lance with the long weapon extending to the right',
+    15: 'Grodrig the Lance edge-on, showing turquoise folds below the dark cloak',
+    16: 'Grodrig the Lance from behind, with turquoise trails fanning out over the base',
+}
+
 def photo(i,caption):
-    return f'<figure><a class="photo" href="{A}/{names[i]}" data-caption="{escape(caption)}" aria-label="Enlarge: {escape(caption)}">{img(i,caption)}<span class="enlarge" aria-hidden="true">↗</span></a><figcaption>{escape(caption)}</figcaption></figure>'
+    description = alternate_descriptions.get(i, caption)
+    return f'<figure><a class="photo" href="{A}/{names[i]}" data-caption="{escape(caption)}" aria-label="Enlarge: {escape(description)}">{img(i,description)}<span class="enlarge" aria-hidden="true">↗</span></a><figcaption>{escape(caption)}</figcaption></figure>'
 
 content='''<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="miniatures.html">Miniatures</a><span>/</span><a href="age-of-sigmar.html">Age of Sigmar</a><span>/</span><span aria-current="page">Drepur’s Wraithcreepers</span></nav>
 <section class="warband-hero"><div><p class="eyebrow">Warhammer Underworlds / My first warband</p><h1>Drepur’s<br><em>Wraithcreepers.</em></h1><p class="lead">Four restless spirits.<br>One painted warband.</p><p>My first Warhammer Underworlds warband, collected here with a closer look at each of its four fighters.</p><a class="button" href="#fighters">Meet the warband <span aria-hidden="true">↓</span></a></div><figure class="hero-photo"><a class="photo" href="drepurs-wraithcreepers/20240929_124806.jpg" data-caption="Drepur’s Wraithcreepers — the complete painted warband" aria-label="Enlarge the complete painted warband">'''+img(17,'The four painted Wraithcreepers, with dark cloaks, turquoise spirits and textured bases',True)+'''<span class="enlarge" aria-hidden="true">↗</span></a><figcaption>The complete warband, at the painting desk.</figcaption></figure></section>
