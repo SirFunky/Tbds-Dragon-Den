@@ -59,7 +59,7 @@ with zipfile.ZipFile(R/'uppdatering-drepurs-wraithcreepers.zip','w',zipfile.ZIP_
     for f in files:z.write(R/f,f)
 # Standalone private Sites presentation; collection links lead to this local gallery.
 D=R/'wraithcreepers-site/dist';D.mkdir(parents=True,exist_ok=True)
-standalone=page.replace('href="index.html"','href="index.html"').replace('href="index.html#projects"','href="#fighters"').replace('href="about.html"',f'href="{source}"').replace('>About</a>','>Hobby journal</a>').replace('href="contact.html"','href="#warband"').replace('>Contact</a>','>Photographs</a>').replace('href="miniatures.html"','href="index.html"').replace('href="age-of-sigmar.html"','href="index.html"')
+standalone=page.replace('href="./"','href="index.html"').replace('href="./#projects"','href="#fighters"').replace('href="about.html"',f'href="{source}"').replace('>About</a>','>Hobby journal</a>').replace('href="contact.html"','href="#warband"').replace('>Contact</a>','>Photographs</a>').replace('href="miniatures.html"','href="index.html"').replace('href="age-of-sigmar.html"','href="index.html"')
 (D/'index.html').write_text(standalone,encoding='utf-8')
 for f in ['site-header.css','age-of-sigmar.css']:shutil.copy2(R/f,D/f)
 shutil.copytree(R/A,D/A,dirs_exist_ok=True)

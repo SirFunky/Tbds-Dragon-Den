@@ -115,10 +115,9 @@ def build():
 <footer class="site-footer shell"><div><a class="footer-brand" href="{base}">IRON STARS</a><p>Your miniatures. A universe of conflict.</p></div><div><a href="{hobby}index.html">TBD’s Dragon Den ↗</a><a href="{hobby}iron-stars.html">Miniature gallery ↗</a><p>Source rulebook v0.0.14 · Website in development</p></div></footer>
 </body></html>
 '''
-        # Explicit filenames work both with file:// previews and HTTP hosting.
-        # Keep absolute canonical URLs and fragment links unchanged.
-        page = re.sub(r'href="((?:\.{1,2}/|[a-z][a-z-]*/)+)"',
-                      r'href="\1index.html"', page)
+        # Use directory URLs on the web, retaining any query strings and anchors.
+        page = re.sub(r'(<a\b[^>]*\bhref="(?:\.{1,2}/|[a-z0-9-]+/)+)index\.html(?=[?#"])',
+                      r'\1', page)
         output = SITE / slug / 'index.html'
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(page, encoding='utf-8')
