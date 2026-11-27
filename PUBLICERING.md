@@ -1,5 +1,19 @@
 # Publicering av TBD's Dragon Den
 
+## Kanoniska webbadresser
+
+Packa upp `uppdatering-kanoniska-adresser.zip` i domänens webbrot hos Inleed.
+Ta med den dolda filen `.htaccess`, som skickar direkta anrop till
+`/index.html` vidare till startsidan med HTTP 301. Om webbhotellet redan
+har en `.htaccess` i webbroten, lägg till reglerna i den befintliga filen.
+
+Öppna domänens inställningar i DirectAdmin. Aktivera **Force SSL with https
+redirect** och välj **non-www** under **Force Redirect**. Kontrollera sedan
+att `http://tbddragonden.com/<sida>` och
+`https://www.tbddragonden.com/<sida>` leder till samma sökväg över HTTPS
+utan `www`. Kontrollera även att `/index.html?test=1` leder till `/?test=1`
+och att äldre adresser till Eldritch Shadows fortfarande omdirigeras.
+
 ## Eldritch Shadows — version 1.0
 
 Introduktionskampanjen använder nu `eldritch-shadows/adventures/Into_the_Fog_v1.0.pdf`, den engelska spelledarutgåvan v1.0 (50 sidor). Sidans nedladdningslänk och versionsmärkning är uppdaterade. Båda äldre DOCX-adresser omdirigeras till PDF-filen. ZIP-paketet innehåller hela den nya kampanj-PDF:en och båda befintliga regelboks-PDF:erna, verifierade mot originalfilerna. De gamla DOCX-filerna behålls lokalt men används inte i den aktuella nedladdningen. Ladda även upp `eldritch-shadows/adventures/.htaccess` för omdirigeringen från den tidigare rena DOCX-adressen.

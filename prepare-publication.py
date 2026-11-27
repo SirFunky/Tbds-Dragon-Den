@@ -55,7 +55,7 @@ def resolve_local(source, url):
     return path
 
 def collect_files():
-    pending = deque(ROOT / name for name in ("index.html", "robots.txt", "sitemap.xml"))
+    pending = deque(ROOT / name for name in ("index.html", "robots.txt", "sitemap.xml", ".htaccess"))
     found = set()
     while pending:
         path = pending.popleft()

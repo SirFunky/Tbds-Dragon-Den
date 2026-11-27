@@ -1,0 +1,6 @@
+# Redirect explicit homepage requests without matching DirectoryIndex rewrites.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{THE_REQUEST} \s/index\.html[?\s]
+  RewriteRule ^index\.html$ https://tbddragonden.com/ [R=301,L]
+</IfModule>
